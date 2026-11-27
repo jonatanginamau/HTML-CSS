@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ex de hover</title>
+    <style>
+        body{
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+        div:hover{
+            color: rgb(5, 19, 221);
+        }
+        div > p{
+            display: none; /* O p que estiver dentro da div não irá aparecer */
+        }
+        div:hover > p{
+            display: block; /* Quando passa o mouse, o texto escondido irá aparecer*/
+            color: blueviolet;
+            background-color: black;
+        }
+    </style>
+</head>
+<body>
+    <h1>Exemplo de Hover</h1>
+        <p>Passa o mouse na cena abaixo:</p>
+     <div>
+        obaa
+        <p>txt escondido</p>
+     </div>
+</body>
+</html>

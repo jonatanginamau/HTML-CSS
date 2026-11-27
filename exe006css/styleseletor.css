@@ -1,0 +1,30 @@
+@charset "UTF-8";
+/*
+ Em HTML id = # em CSS
+ class em html = . em CSS
+*/
+body{
+    text-align: justify;
+    font-family:'Times New Roman', Times, serif;
+    background-image: linear-gradient(to right, aqua, yellow)
+}
+h1{
+    color: rgb(31, 10, 224);
+}
+
+#principal{
+    background-color: beige;
+    text-align: center;
+    color: rgb(216, 65, 5);
+}
+
+.basic{
+    color: rgba(4, 173, 4, 0.733);
+}
+.middle{
+   color: rgb(170, 7, 7);
+}
+.advanced{
+   color: blueviolet;
+   font-style:italic ;
+}

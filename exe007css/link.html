@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links</title>
+    <style>
+        a{ /*Config padrão do link*/
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            text-decoration: none; 
+        }
+        a:visited{/* Link já visitado*/
+            color: darkred; /* Links já visitados ficam da cor darkred*/
+        }
+        a:hover{ /* Link com mouse por cima*/
+            text-decoration: underline; /* Quando passar o mouse em cima, fica com underline. */
+        }
+        a:active{ /* Cor que o link assume no moment em q é clicado*/
+            color: aqua;
+        }
+        a::after{/**/
+           content: '[Link]';
+        }
+    </style>
+</head>
+<body>
+    <h1>Personalizar links</h1>
+    <ol>
+        <Li><a href="https://github.com/gustavoguanabara/html-css/blob/master/aulas-pdf/15%20-Seletores%20personalizados.pdf">Cenas</a></Li>
+       <Li><a href="https://youtube.com">Extremamente</a></Li>
+       <Li> <a href="https://musclewiki.com/pt-br/exercises/calves/bodyweight">Complicadas</a></Li>
+    </ol>
+</body>
+</html>

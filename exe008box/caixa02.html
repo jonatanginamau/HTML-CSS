@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt'br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grouping tags</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-image: linear-gradient(to right, gold, darkred);
+            margin: 0px;
+        }
+        header{
+            padding: 20px;
+            background-color: rgb(241, 238, 6);
+            margin: 10px;
+            box-shadow:2px 2px 9px 4px rgba(0, 0, 0, 0.74);
+            border-radius: 20px;
+        }
+        main{
+            background-color: rgb(128, 24, 24);
+            padding: 20px;
+            margin: 10px;
+            border-radius: 5px;
+        }
+        article{
+            background-color: darkgoldenrod;
+            padding: 2px;
+            border-radius: 10px 60px 10px 60px;
+        }
+        article > aside{
+            background-color: beige;
+        }
+        footer{
+            background-color: rgba(245, 245, 4, 0.788);
+            color: rgb(204, 21, 8);
+            text-align: center;
+            padding: 5px;
+            margin: 0px;
+        }
+        #bola{
+            height: 100px;
+            width: 100px;
+            margin: 100px;
+            background-color: beige;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+         <h1>Meu site</h1>
+         <nav>
+            <a href="#">Oba</a>
+            <a href="#">yeah</a>
+            <a href="#">21</a>
+            <a href="#">W no kids</a>
+         </nav>
+    </header>
+     <h1>Tags de agrupamento.</h1>
+     <p>Sempre foram o &lt;span&gt; e &lt;div&gt;</p>
+     <main>
+        <section id="assuntos">
+
+        </section>
+        <section id="news">
+            <article>
+                <h2>News about anything</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus ipsum mollitia et iste sequi repellat doloremque nisi suscipit! Eos quaerat illo aperiam. Impedit delectus earum pariatur iusto quaerat? Laborum, laudantium.</p>
+                <aside>
+                    <p>Artigo written by you know who</p>
+                </aside>
+            </article>
+
+        </section>
+     </main>
+     <footer>
+        <p>Made by the GOAT</p>
+     </footer>
+     <div id="bola"></div>
+</body>
+</html>

@@ -1,0 +1,22 @@
+@charset "UTF-8";
+body{
+    background-color: rgb(136, 122, 43);
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1{
+    color: rgb(8, 8, 228);
+    background-color: beige;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+h2{
+    color: rgb(196, 8, 8);
+
+}
+p{
+    color: rgb(11, 5, 100);
+}
+a{
+    color: aqua;
+    background-color: rgb(11, 8, 15);
+}

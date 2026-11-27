@@ -1,0 +1,142 @@
+@charset "UTF8";
+
+
+:root{  /*Em CSS aqui é onde se declaram as vars globais, começa com --*/
+    
+    --cor1: #2D9133;  /*Estas cores irão aparecer ao fzr ctrl space*/
+    --cor2: #0B4D29;
+    --cor3: #45FF51;
+    --cor4: #80C04B;
+    --cor5: #06eD1E;
+
+    --font: Verdana, Arial, 'Times New Roman', sans-serif;
+}
+
+* { /* * seleciona tudo, fizemos isso pra eliminar as margens pré definidas*/
+   margin: 0px;
+   padding: 0px;
+}
+body{
+    background-color: #c5edb6;
+    font-family:'Courier New', Courier, monospace ;
+}
+
+a.extern::after{ /* Tudo que é link com a class extern terá uma corrente à frente*/
+       content: '\00A0\1F517'; /* \00A0 dá um space between o link e a corrente*/
+}
+header{
+     background-image: linear-gradient(to bottom, #1ba82a , var(--cor2) );
+     min-height: 150px;
+     text-align: center;
+     padding-top: 30px;
+}
+
+header > h1{ /*Esse > faz com que no header somente o h1 leve esse style*/
+    
+    color: #ffffff;
+    font-size: 3em;
+    font-weight: bold;
+    padding-bottom: 15px;
+    text-shadow: 0px 10px 10px rgba(0, 0, 0, 0.781);
+    
+}
+header > p{/*Todo p dentro do header levará esssa formatação*/
+color: #ffffff;
+font-size: 25px;
+text-shadow: 0px 10px 10px black ;
+
+}
+nav{
+     background-color: var(--cor2) ;
+    padding: 10px;
+    box-shadow: 0px 7px 9px rgba(0, 0, 0, 0.37);
+  
+}
+nav > a{
+    color: beige;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+    margin: 1px;
+}
+nav > a:hover{
+    background-color: var(--cor5);
+    color: var(--cor2);
+    border-radius: 5px;
+    transition-duration: 0.5s;
+    text-decoration: underline;
+}
+main{
+    background-color: #ffffff;
+    min-width: 300px;
+    max-width: 1000px;
+    margin: auto;
+    margin-top: 2px;
+    margin-bottom: 30px;
+    padding: 20px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.473);
+    border-radius: 30px;
+   /* border-bottom-left-radius: ;
+    border-bottom-right-radius: ;  para arendodar only os inferiores   */
+}
+main > img{
+    
+    display: block;
+    margin: 0 auto;
+}
+
+main p { /* Sem > para isso englobe todo p, mesmo que esteja dentro de um article ou aside. Se estiver no main, será englobado */
+  margin: 15px 0px 15px 0px;
+  text-align: justify;
+  text-indent: 30px; /* Recuo de texto */
+  line-height: 1.5em; /* Espaçamento entre líneas*/
+
+}
+ main strong{
+    color: var(--cor2);
+    font-weight: 900;
+    background-color: var(--cor5);
+    padding: 2px 6px;
+ }
+
+
+main h1{
+    font-family: var(--font);
+    color: #0f4715;
+}
+
+main h2{
+    font-family: 'Times New Roman', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #0B4D29;
+    font-size: 1.8em;
+    background-image: linear-gradient(to right, var(--cor5), transparent);
+    border-radius: 3px;
+    text-indent: 15px;
+}
+aside{
+    margin-top: 30px;
+    background-color: #4cce55;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.466) ;
+    
+}
+aside > h3{
+    color: #f8f8f8;
+     background-color: #0B4D29;
+     padding: 5px;
+     margin: -10px -10px 0px -10px; /* Margem negativa pra voltar pra esses lados q esão negativos*/
+     border-top-left-radius: 10px;
+     border-top-right-radius: 10px;
+     text-indent: 15px;
+     text-shadow: 5px 5px 5px rgba(0, 0, 0, 0.658);
+
+#video{
+    background-color: black;
+}
+}
+footer{
+    color: #ffffff;
+    background-color: #15751c;
+    text-align: center;
+}
