@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalização de fundo</title>
+    <style>
+        body{
+
+        }   
+        .qua{
+            background-image: url(imagens/wallpaper002.jpg);
+            height: 100px;
+            border: 1px solid black;
+            margin: 10px;
+            border-radius: 10px;
+        }
+        /*Bg-position ajuda a alinhar a img como qres*/
+        #q1{
+            background-position: left top; /*Esse é padrão*/
+        }
+        #q2{
+            background-position: left center;
+        }
+        #q3{
+            background-position: right bottom;
+        }
+    </style>
+</head>
+<body>
+    <h1></h1>
+     <div class="qua" id="q1"></div>
+
+    <div  class="qua" id="q2"></div>
+
+    <div  class="qua" id="q3"></div>
+    
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de img de fndo</title>
+    <style>
+        div.qua{
+            display: inline-block;
+            border: 2px solid black;
+            border-radius: 10px;
+            width: 300px;
+            height: 300px;
+            background-color: lightgray;
+            text-align: center;
+            font-size: 25px;
+        }
+        #q1{
+            background-color: aqua;
+        }
+        #q2{
+            background-image: linear-gradient(to bottom, yellow, rgb(101, 13, 184));
+        }
+        #q3{
+            margin-top: 2px;
+            color: beige;
+            background-image: url(imagens/pattern001.png);
+        }
+    </style>
+</head>
+<body>
+    <h2>3 maneiras de configurar o fundo:</h2>
+    <div class="qua" id="q1">Com Background-color</div>
+
+    <div  class="qua" id="q2">Com linear-gradient</div>
+
+    <div  class="qua" id="q3">Com background-image: url()</div>
+</body>
+</html>
