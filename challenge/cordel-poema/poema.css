@@ -61,6 +61,10 @@ section{
     padding-left: 100px;
 }
 
+section > p{
+    padding-bottom: 2em;
+}
+
 .normal{
     background-color: white;
     color: black;
@@ -69,13 +73,27 @@ section{
 .img{
     background-color:rgb(88, 83, 83) ;
     color: white;
+    box-shadow: inset 6px 6px 13px 0px rgba(0, 0, 0, 0.589); /*Sombra pra dentro */
+    background-attachment: fixed; /*Aqui é que causa o efeito paralax* */
 }
 
 .img > p {
-    background-color: rgba(65, 55, 55, 0.397);
+    background-color: rgba(22, 19, 19, 0.61);
     display: inline-block;
     padding: 15px;
     border-radius: 15px;
+    text-shadow: 2px 2px 0px black;
+}
+
+#img1{
+    background-image: url(imagens/background001.jpg);
+    background-position: right center;
+    background-size: cover;
+}
+#img2{
+    background-image: url(imagens/background002.jpg);
+    background-position: right center;
+    background-size: cover;
 }
 
 footer{
