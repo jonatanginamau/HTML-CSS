@@ -9,7 +9,7 @@
             height: 100px;
             width: 100px;
             border-collapse: collapse;/*Pra a borda se parecer mais com a de uma table*/
-            margin-bottom:10px
+            margin-bottom:100px
         }
         td{
             border: 2px solid black;
@@ -19,6 +19,9 @@
         }
         tr{
             background-color: aqua;
+        }
+        .tab{
+            background-color: rgb(58, 223, 8);
         }
     </style>
 </head>
@@ -41,20 +44,29 @@
             <td>C3</td>
         </tr>
     </table>
-
+      <h2>Anatomia de tabelas grandes(THEAD, TBODY, TFOOTER)</h2>
      <table>
-        <tr> <!--(table row) Primeira linha -->
-            <td>A1</td> <!--(Table data)-->
-            <td>B1</td>
-            <td>C1</td>
-        </tr>
-          <tr> 
-            <td>A2</td> 
-            <td>B2</td>
-            <td>C2</td>
-        </tr>
+        <thead>
+            <tr>
+                <th>Município</th>
+                <th>people</th>
+            </tr>
+        </thead>
+        
+        <tbody>
+            <tr>
+                <td class="hj">Talatona</td>
+                <td>1003</td>
+                <td>C1</td>
+            </tr>
+              <tr>
+                <td>Belas</td>
+                <td>2007</td>
+                <td>C2</td>
+            </tr>
+        </tbody>
         <tr> 
-            <td>A3</td> 
+            <td>Camama</td> 
             <td>B3</td>
             <td>C3</td>
         </tr>
