@@ -1,0 +1,33 @@
+@charset "UTF-8";
+
+/* Style pra telas */
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+html{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+header{
+    background-color: lightgray;
+}
+
+header > h1{
+    text-align: center;
+}
+ul > li{
+    display: inline-block;
+    padding: 10px;
+    background-color: rgb(92, 86, 86);
+    color: white;
+}
+menu > ul{
+    background-color: gray;
+}
+
+article{
+    width: 600px;
+    margin: auto;
+}
