@@ -6,6 +6,9 @@
     margin: 0px;
     padding: 0px;
 }
+body{
+    background-color: lightgray;
+}
 html{
     font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
@@ -16,6 +19,7 @@ header{
 
 header > h1{
     text-align: center;
+    padding: 10px;
 }
 ul > li{
     display: inline-block;
@@ -27,7 +31,22 @@ menu > ul{
     background-color: gray;
 }
 
+main{
+    margin-top: 15px;
+}
+
 article{
+    text-align: justify;
+    text-indent: 15px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 15px;
     width: 600px;
     margin: auto;
+}
+article > h2{
+    padding-bottom: 15px;
+}
+article > p{
+    margin-bottom: 12px;
 }
