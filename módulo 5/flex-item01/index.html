@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex box</title>
+    <style>
+        div.conteiner{
+            background-color: aqua;
+            display: flex;
+            flex-flow: row wrap;
+            height: 400px;
+            align-items: flex-start;
+        }
+        div.item{
+            background-color: blueviolet;
+            border: 1px solid black;
+            text-align: center;
+            padding: 20px;
+            
+        }
+        #b{
+            align-self: center;
+        }
+        #a{
+            align-self: flex-end;
+        }
+        #d{
+            align-self: stretch;
+        }
+    </style>
+</head>
+<body>
+   <div class="conteiner">
+        <div class="item" id="a">
+            a
+        </div>
+         
+        <div class="item" id="b">
+            b
+        </div>
+            
+        <div class="item">
+            c
+        </div>
+
+        <div class="item" id="d">
+            d
+        </div>
+
+        <div class="item">
+            e
+        </div>
+
+        <div class="item">
+            f
+        </div>
+
+        <div class="item">
+            g
+        </div>
+
+   </div>
+</body>
+</html>
