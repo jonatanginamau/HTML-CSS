@@ -17,12 +17,35 @@ header{
     background-color: darkgreen;
     color: aliceblue;
     padding: 10px;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;/* Aqui o h1 fica no main-start e o nav fica no main-end */
+    align-items: center; /* O nav e o h1 q estão no header vão ficar no centro do cross-axis. */
 }
 header > h1{
     border: 1px dotted;
+    flex: 0 0 200px;/* O h1 não cresce(flex-grow) e nem fica pequeno(flex-shrink), mas tem o espaço fixo de 200px(flex-basis) */
 }
 header > nav{
     border: 1px dotted;
+    display: flex; /* Para que o nav se torne um contêiner e os <a> nele sejam itens flex. */
+    flex-flow: row wrap;
+    justify-content: flex-start;
+}
+header > nav > a{
+    color: white;
+    text-decoration: none;
+    background-color: rgba(0, 0, 0, 0.623);
+    padding: 5px;
+    border-radius: 7px;
+    margin: 5px;
+    text-align: center;
+}
+header>nav>a:hover{
+    cursor: pointer;
+    color: green;
+    background-color: rgb(129, 243, 123);
+    transition-duration: 0.3s;
 }
 
 
