@@ -5,11 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Menu Flexbox</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mobile.css" media="screen and (max-width: 750px)">
 </head>
 <body>
     <header>
         <h1>Meu Site</h1>
-        <nav>
+        <button id="btn" onclick="revelar()">Ver Menu</button>
+        <nav id="navi">
             <a href="">Opção 1</a>
             <a href="">Opção 2</a>
             <a href="">Opção 3</a>
@@ -33,5 +35,21 @@
        </p>
     </main>
     
+    <script>
+        function revelar(){
+            if(window.innerWidth <= 613){ //Se a width for < ou = a 613px...
+                if(navi.style.display == 'flex'){
+                    navi.style.display = 'none'//Se estiver a mostrar...esconde
+                }else{ // Se não estiver a mostrar...mostra
+                navi.style.display = 'flex'  
+                }
+           }
+        }
+        window.addEventListener('resize', function(){
+            if(window.innerWidth > 613){
+                navi.style.display = ''//Isso deixa o css voltar a controlar a apresentação do menu.
+            }
+        })
+    </script>
 </body>
 </html>

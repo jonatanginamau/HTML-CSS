@@ -1,0 +1,41 @@
+@charset "UTF-8";
+
+/* Aqui vai a media query pra tefone  */
+@media screen and (max-width:613px) {
+
+body{
+    background-color: rgb(59, 122, 64);
+}
+
+header > h1{
+    font-size: 3em;
+    flex: 0 0 50px;
+}
+button{
+    display: block;
+    font-weight: bold;
+    color: rgb(34, 179, 34);
+    padding: 5px;
+    border-radius: 10px;
+    border: 1px solid rgb(0, 255, 0);
+    margin: 5px;
+}
+button:hover{
+    cursor: pointer;
+    color: black;
+    background-color: rgb(161, 224, 161);
+    transition-duration: 0.3s;
+}
+header > nav{
+    display: none
+} 
+header, header >nav{
+    flex-flow: column nowrap;
+}
+header > nav > a{
+    width: 90vw;
+}
+
+    
+}
+
