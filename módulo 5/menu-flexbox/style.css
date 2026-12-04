@@ -23,7 +23,7 @@ header{
     align-items: center; /* O nav e o h1 q estão no header vão ficar no centro do cross-axis. */
 }
 header > h1{
-    border: 1px dotted;
+    border: 1px dotted; /* Só para poder visualizar o limite do h1 */
     flex: 0 0 200px;/* O h1 não cresce(flex-grow) e nem fica pequeno(flex-shrink), mas tem o espaço fixo de 200px(flex-basis) */
 }
 header > nav{
@@ -51,10 +51,12 @@ header>nav>a:hover{
 
 main{
     background-color: white;
-    margin: 10px;
+    margin: auto;
     margin-top: 20px;
     padding: 10px;
     border-radius: 10px;
+    height: 60vh;
+    width: 70vw;
     box-shadow: 0px 0px 10px rgb(0, 0, 0);
     text-align: justify;
 }
