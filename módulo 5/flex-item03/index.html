@@ -8,12 +8,22 @@
         div.conteiner{
             background-color: aqua;
             display: flex;
+            height: 200px;
+            flex-flow: row nowrap;
+            align-items: center;
+            justify-content: space-evenly;
         }
         div.item{
             background-color: blueviolet;
             border: 1px solid black;
+            padding: 10px;
+            height: 20px;
             text-align: center;
-            flex: auto;
+            align-content: center;
+            flex-basis: 90px;
+            flex-shrink: 1;
+            flex-grow: 1;
+            
         }
     </style>
 </head>
@@ -29,22 +39,6 @@
             
         <div class="item">
             c
-        </div>
-
-        <div class="item">
-            d
-        </div>
-
-        <div class="item">
-            e
-        </div>
-
-        <div class="item">
-            f
-        </div>
-
-        <div class="item">
-            g
         </div>
 
    </div>
