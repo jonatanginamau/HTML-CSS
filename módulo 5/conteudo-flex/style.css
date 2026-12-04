@@ -9,6 +9,12 @@
 body{
  line-height: 1.5em; /* Espaçamento */   
 }
+img{
+    height: 300px;
+    width: 200px;
+    display: block;
+    margin: auto;
+}
 
 p, h1, h2{
     margin-bottom:10px;
@@ -22,4 +28,29 @@ header, section.normal{
 section.flex-cont{
     padding: 20px;
     background-color: rgb(202, 187, 187);
+    display: flex;
+    flex-flow: column nowrap;
 }
+
+
+article.text-media{
+    display: flex;
+    flex-flow: row wrap;
+}
+article.media-text{
+    display: flex;
+    flex-flow: row wrap-reverse ;
+}
+article>div.text{
+    flex: 1 1 500px;
+    border: 5px dashed green;/*Só pra ver melhor*/
+}
+article>div.media{
+    flex: 1 1 500px;
+    border: 5px dotted blue;
+}
+div.media >iframe{
+    display: block;
+    margin: auto;
+}
+
