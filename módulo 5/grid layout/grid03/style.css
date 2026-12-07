@@ -14,8 +14,15 @@
     grid-row-end: 2;
     grid-column-start: 1; */
    /* grid-column-end: 5; /* Esses números são colocados de acordo com o grid-line msm, e ñ a quantidade de colunas ou linhas  */
-    grid-row: 1 / 2;
-    grid-column: 1 / span 4;
+
+   /* Simplificação do code acima. */
+   /* grid-row: 1 / 2;
+    grid-column: 1 / span 4; /* span expandiu pra 4 linhas */
+
+    /* Simplificação do code acima. */
+    grid-area: 1 / 1 / 1 / span 4;
+
+
 }
 .box2{
     background-color: brown;
