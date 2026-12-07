@@ -1,0 +1,33 @@
+@charset "UTF-8";
+
+#container{
+    display: grid;
+    grid-template: repeat(3, 100px) / repeat(4, 1fr);
+    text-align: center;
+    gap: 10px;
+}
+
+.box1{
+    background-color: aqua;
+    border: 1px dotted blue;
+    grid-row-start: 1;
+    grid-row-end: 2;
+    grid-column-start: 1;
+    grid-column-end: 5; /* Esses números são colocados de acordo com o grid-line msm, e ñ a quantidade de colunas ou linhas  */
+}
+.box2{
+    background-color: brown;
+    border: 1px solid red;
+    grid-row-start: 2;
+    grid-row-end: 4;
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+.box3{
+    background-color: lightgreen;
+    border: 1px dashed green;
+    grid-row-start: 2;
+    grid-row-end: 4;
+    grid-column-start: 3;
+    grid-column-end: 5;
+}
